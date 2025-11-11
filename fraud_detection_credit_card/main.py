@@ -140,4 +140,5 @@ else:
     st.info("👆 Please upload a CSV file to start fraud detection.")
 
 st.markdown("---")
-st.caption("Developed by Aryan Sharma 💻 | Powered by XGBoost & Streamlit 💙")
+st.caption(" Powered by XGBoost & Streamlit 💙")
+
